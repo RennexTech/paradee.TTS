@@ -73,7 +73,7 @@ if errorlevel 1 (
     set "PYTHON_CMD=python"
 ) else (
     set "PYTHON_CMD=py -3.12"
-    %PYTHON_CMD% -c "import sys" >nul 2>&1
+    !PYTHON_CMD! -c "import sys" >nul 2>&1
     if errorlevel 1 set "PYTHON_CMD=py -3"
 )
 echo [*] Python found: %PYTHON_CMD%
